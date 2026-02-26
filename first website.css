@@ -1,0 +1,974 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.list ul{
+    
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 600px;
+    list-style: none;
+    font-size: 20px;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 40px;
+}
+
+.list button{
+    height: 35px;
+    width: 150px;
+    font-size: 20px;
+    background-color: lightcoral;
+    border: 10px;
+    border-radius:50px ;
+
+}
+.list button a{
+   
+   color: white;
+   text-decoration: none;
+}
+
+.hero-section{
+    /* align-items: center; */
+    background-image: url("https://preview.colorlib.com/theme/mediplus/images/bg_3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    height: 700px;
+    width: 100%;
+
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 500px;
+    padding-left: 200px;
+    
+}
+
+.content p{
+   color: blue;
+    font-size: 17px;
+    opacity: 0.7;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+     margin-top: 40px;
+}
+.content p1{
+    color: grey;
+    font-size: 18px;
+    opacity: 0.7;
+    font-family: Arial, Helvetica, sans-serif;
+     margin-top: 20px;
+}
+.contenta h1{
+    
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.content h1{
+    
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.content button{
+   
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    background-color: blue;
+    color: white;
+    height: 58px;
+    width: 235px;
+    border: 0;
+    border-radius: 50px;
+     margin-top: 20px;
+}
+.butondiv button a{
+    color: white;
+    text-decoration: none;
+}
+.content button a{
+text-decoration: none;
+color: white;
+}
+.content2{
+  
+    /* padding: 162px 0px 50px 50px; */
+    /* height: 730px; */
+
+}
+
+.contenta{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 500px;
+   
+    
+    
+}
+.butondiv{
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+    gap: 50px;
+}
+
+.makeandappointment {
+    height: 60px;
+    width:220px ;
+    font-size: 20px;
+    border-radius: 40px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.us{
+     height: 60px;
+    width:150px ;
+    font-size: 20px;
+    border-radius: 40px;
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+
+.contenta p{
+    color: grey;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+.imgcon{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+   
+    gap: 50px;
+}
+
+
+
+.contenta h1{
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+
+.content3 h1{
+    font-size: 50px;
+    text-transform: capitalize;
+}
+
+.content3 h2{
+    font-size:30px;
+}
+
+.content3 p{
+    color: grey;
+}
+
+.content3 a{
+    background-color: lightgrey;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.content3 b{
+    background-color: white;
+
+}
+
+
+.a1 h2{
+    font-size: 35px;
+    text-transform: capitalize;
+    font-style: Arial, Helvetica, sans-serif;;
+}
+
+.a1 p{
+    font-size:18px ;
+    font-style: Arial, Helvetica, sans-serif;
+}
+
+.a2 h2{
+    font-size: 35px;
+    text-transform: capitalize;
+    font-style: Arial, Helvetica, sans-serif;;
+}
+
+.a2 p{
+    font-size:18px ;
+    font-style: Arial, Helvetica, sans-serif;
+}
+
+#formblock input{
+    height: 40px;
+    width: 340px;
+    border-radius: 20px;
+    border: 0.5px solid lightgray;
+    padding-left: 10px;
+   
+}
+
+#formblock input::placeholder{
+   text-transform: capitalize;
+   font-size: 18px;
+   
+}
+
+.b{
+    line-height: 35px;
+}
+
+.b button{
+    text-transform: capitalize;
+    color:white ;
+    font-size: 20px;
+    height: 40px;
+    width: 132px;
+    background-color: red;
+    border: 0;
+    border-radius: 60px;
+    padding: 8px;
+    
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: whitesmoke;
+   gap: 100px;
+   height: 600px;
+   
+   
+}
+
+.form1 p{
+  color: blue;
+  font-size: 20px;
+  text-transform: capitalize;
+  
+}
+
+.form1{
+    background-color: white;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.abab1{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 80px;
+   
+}
+
+.abab1 h2{
+    font-size: 32px;
+    text-transform: capitalize;
+}
+.ab{
+    display: flex;
+    flex-direction: row;
+    gap: 170px;
+    
+     
+}
+
+.ab1{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    font-size: 18px;
+   
+}
+
+.a11{
+    margin-left: 50px;
+}
+
+
+
+.img1 h1{
+    color: white;
+    z-index: 2;
+    position: relative;
+}
+.img1 p{
+color: white;
+font-size: 20px;
+ z-index: 2;
+    position: relative;
+}
+
+.btag{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.img1 button{
+    background-color: white;
+    text-transform: capitalize;
+    font-size: 20px;
+  height: 45px;
+  width: 280px;
+  border: 0;
+  border-radius: 40px;
+ padding: 10px ;
+     z-index: 2;
+  
+    position: relative;
+
+}
+.img1 button a{
+    color: black;
+    text-decoration: none;
+}
+.img1{
+/* align-items: center; */
+ 
+   text-align: center;
+     text-transform: capitalize;
+    font-size: 30px;
+    font-style: Arial, Helvetica, sans-serif;
+     height:550px;
+    gap: 20px;
+    position: relative;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+     background-image: url("https://dm0qx8t0i9gc9.cloudfront.net/thumbnails/video/GTYSdDW/group-of-happy-doctors-meeting-at-hospital-office_vk3wwzkb_thumbnail-1080_01.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+
+.img1::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+ 
+   z-index: 1;
+  
+   background-color: rgba(0, 0, 0, 0.5);
+}
+
+.Neurology{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    
+}
+
+
+.box{
+    display: flex;
+    flex-direction: row;
+    font-size: 18px;
+    font-style:Arial, Helvetica, sans-serif; 
+    
+}
+
+.boxe1{
+    text-transform: capitalize;
+    border: 2px solid lightgray;
+    height: 180px;
+    width: 140px;
+    padding: 40px 100px 40px 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    
+}
+.boxes p{
+    color: gray;
+    width: 100%;
+    font-size:20px ;
+}
+
+.boxe1 i{
+    font-size: 40px;
+    color: blue;
+}
+
+.boxe1:hover{
+    background-color: blue;
+    color: white;
+}
+
+.boxe1:hover p{
+  
+    color: white;
+}
+
+.boxe1:hover i{
+  
+    color: white;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+    font-size: 23px;
+    margin-top: 120px;
+    gap: 80px;
+}
+
+.parent p{
+    
+    font-size: 20px;
+    margin-top: 30px;
+    color: gray;
+}
+
+.peraphoto{
+    gap: 20px;
+}
+
+.drphotos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.a h1{
+    font-size: 30px;
+    text-transform: capitalize;
+    margin-top: 18px;
+}
+.a h6{
+    color: blue;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-top: 18px;
+}
+.a p{
+    font-size: 20px;
+    color: grey;
+    margin-top: 18px;
+}
+.a button{
+    background-color: blue;
+    color: white;
+    width: 110PX;
+    height: 40PX;
+    border: 0;
+    border-radius: 40px;
+    font-size:19px;
+    margin-top: 18px;
+}
+.a button a{
+    color: white;
+    text-decoration: none;
+}
+.parent2{
+    background-image: url("https://preview.colorlib.com/theme/mediplus/images/bg_3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 520px;
+    width: 100%;
+    margin-top: 120px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    position: relative;
+    z-index: 0;
+    background-attachment: fixed;
+}
+
+.parent2::after{
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 255, 0.5);
+  z-index: 1;
+}
+
+.k1{
+    text-transform: capitalize;
+    font-size: 25px;
+    color: white;
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+text-align: center;
+align-items: center;
+width: 500px;
+z-index: 2;
+}
+
+.k{
+    text-transform: capitalize;
+    color: white;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+    z-index: 2;
+}
+.k h1{
+    font-size: 50px;
+    margin-top: 20px;
+    text-transform: none;
+}
+.k button{
+    background-color: orangered;
+    color: white;
+    height: 52px;
+    width: 225px;
+    font-size: 18px;
+    border-radius: 50px;
+    border: 0;
+    margin-top: 20px;
+}
+.k button a{
+    color: white;
+    text-decoration: none;
+}
+.k p{
+    font-size: 17px;
+}
+
+.box2{
+      display: flex;
+   flex-direction: column;
+  gap: 50px;
+    
+}
+.box4{
+   display: flex;
+   flex-direction: column;
+  gap: 50px;
+}
+
+.parents3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   align-items: center;
+
+}
+
+.kk1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+     margin-top: 110px;
+     gap: 20px;
+}
+.kk2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+     margin-top: 50px;
+     gap: 20px;
+}
+.kk{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+   margin-top: 50px;
+    text-transform: capitalize;  
+    gap: 25px;
+}
+.kk h1{
+color: black;
+text-transform: capitalize;
+font-size: 50px;
+}
+.kk p{
+    color: grey;
+    text-transform: capitalize;
+    font-size: 18px;
+}
+.kk1 p{
+    color: orangered;
+    
+}
+.kk2 p{
+    color: orangered;
+}
+.kk1 h2{
+    font-size: 30px;
+}
+.kk2 h2{
+    font-size: 30px;
+}
+.kk1 p1{
+color: gray;
+font-size: 20px;
+ margin-top: 20px;
+}
+.kk2 p1{
+color: gray;
+font-size: 20px;
+ margin-top: 20px;
+}
+.kk1 button{
+    text-transform: capitalize;
+    background-color: blue;
+    color: white;
+   height: 40px;
+    width: 120px;
+    font-size: 18px;
+    border-radius: 50px;
+    border: 0;
+}
+.kk1 button a{
+    
+    color: white;
+   text-decoration: none;
+}
+.kk2 button{
+    text-transform: capitalize;
+    background-color: blue;
+    color: white;
+    height: 40px;
+    width: 120px;
+    font-size: 20px;
+    border-radius: 50px;
+    border: 0;
+}
+.kk2 button a{
+    
+    color: white;
+   text-decoration: none;
+}
+
+.parent4{
+    display: flex;
+   justify-content: space-around;
+   margin-top: 280px;
+}
+
+.heading{
+    display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.heading p{
+    font-size: 18px;
+}
+.heading h1{
+    font-size: 50px;
+}
+.heading1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 50px;
+    text-align: none;
+    align-items: none;
+}
+.heading1 p{
+    color: gray;
+}
+.heading1 h6{
+    color: grey;
+}
+
+.contactus{
+    /* display: flex;
+    flex-direction: column; */
+    /* justify-content: center; */
+    text-align: center;
+    /* align-items: center; */
+    margin-top: 100px;
+}
+
+.contact1 h1{
+   font-size: 50px;
+   text-transform: capitalize;
+}
+.contact1 p{
+    margin-top: 20px;
+    color: gray;
+    font-size: 19px;
+   
+}
+
+.contact11 p{
+    color: gray;
+    font-size: 18px;
+   margin-top: 30px;
+}
+
+
+.contact11 h4{
+  margin-top: 30px;
+   font-size: 20px;
+}
+
+.contact11{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    /* text-align: center; */
+    /* align-items: center; */
+   
+}
+.c1 i{
+    font-size: 30px;
+    text-align: center;
+}
+.c{
+font-size: 18px;
+gap: 30px;
+text-transform: capitalize;
+ display: flex;
+    justify-content: center;
+ flex-direction: row;
+ /* justify-content: space-around; */
+ /* text-align: center;
+ align-items: center; */
+}
+
+.c1{
+    height: 336px;
+    width: 260px;
+    background-color: whitesmoke;
+    /* text-align: center; */
+ /* align-items: center; */
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ text-align: center;
+ align-items: center;
+
+}
+.c222{
+        height: 336px;
+    width: 260px;
+    background-color: whitesmoke;
+    /* text-align: center; */
+ /* align-items: center; */
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ text-align: center;
+ align-items: center;
+}
+
+.c222 i{
+    font-size: 30px;
+    margin-top: 40px;
+}
+.formbox{
+    display: flex;
+    flex-direction: row;
+    margin-top: 40px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.f2{
+     height: 600px;
+    width: 600px;
+background-color: whitesmoke;
+
+   
+}
+.f1{
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+     text-align: center;
+    align-items: center;
+   height: 600px;
+    width: 600px;
+    background-color: gainsboro;
+    gap: 25px;
+}
+
+.icons{
+    font-size: 50px;
+}
+
+.f1 h2{
+    font-size: 28px;
+    color: #3c4043;
+}
+.f1 p{
+     font-size: 14px;
+    color: #3c4043;
+}
+
+#formboxes1{
+    line-height: 90px;
+    margin-top: 25px;
+}
+
+ #formboxes1 input{
+      height: 40px;
+    width: 340px;
+    border-radius: 5px;
+    border: 0.5px solid lightgray;
+    padding-left: 10px;
+    outline: none;
+}
+
+#formboxes1 input::placeholder{
+   text-transform: capitalize;
+   font-size: 16px;
+   
+}
+
+ #formboxes1 textarea{
+    border-radius: 5px;
+    border: 0.5px solid lightgray;
+    padding-left: 10px;
+    outline: none;
+    padding: 10px 15px;
+  
+}
+
+ #formboxes1 textarea::placeholder{
+  
+    text-transform: capitalize;
+   font-size: 16px;
+
+}
+
+#formboxes1 button {
+   text-transform: capitalize;
+   font-size: 18px;
+background-color: orangered;
+height: 56px;
+width:200px ;
+color: white;
+border: 0;
+border-radius: 30px;
+}
+.btag a{
+   
+color: white;
+text-decoration: none;
+}
+.img55{
+    background-image:url("https://img.freepik.com/free-photo/stethoscope-white-surface_144627-33830.jpg?t=st=1722039575~exp=1722043175~hmac=0c57993ea60d57fbacd466da2510bf5dd69d632d3fe38cc2bd1f8e725c7cb977");
+    margin-top: 86px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+    font-size:20px ;
+    height: 650px;
+     position: relative;
+    z-index: 0;
+}
+
+.m1{
+    display: flex;
+flex-direction: row;
+justify-content: space-around;
+
+}
+
+.m p{
+color:grey ;
+font-size: 18px;
+}
+
+.m2{
+    color: grey;
+    font-size: 18px;
+}
+
+ .img55::after{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+   z-index: 1;
+   background-color: whitesmoke(0, 0, 0, 0.5);
+ }
+
+ .m{
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+    text-transform: capitalize;
+ }
+ .m ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: baseline;
+    gap:10px;
+    font-size: 18px;
+    
+ }
+
+ .l a{
+    text-decoration: none;
+ }
+
+ .l ul{
+      list-style: none;
+  padding-left: 1.5rem;
+ }
+
+.l ul li::marker {
+  content: "➜ ";
+  color: blue;
+}
+.m ul li::marker {
+  content: "➜ ";
+  color: blue;
+}
